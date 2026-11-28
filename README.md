@@ -261,13 +261,7 @@ Org      : Ministry of MSME, Govt. of India
 
 ---
 
-## 📈 Contribution Activity Graph
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gajapathi-18&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph"/>
-
-</div>
 
 ## 🐍 GitHub Metrics
 
@@ -279,14 +273,7 @@ Org      : Ministry of MSME, Govt. of India
 
 ---
 
-## 💬 Dev Quote
 
-<div align="center">
-
-> *"Talk is cheap. Show me the code."*
-> — Linus Torvalds
-
-</div>
 
 ---
 
