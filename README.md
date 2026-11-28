@@ -52,6 +52,18 @@ const gajapathi = {
 - 🎙️ Built **Venus**, a Python voice assistant
 - 🌱 Currently mastering **DSA** and system design
 
+<details>
+<summary><b>✨ More about me (click to expand)</b></summary>
+
+<br/>
+
+- 🎯 Goal: land an SDE role and build backend systems that scale
+- 🧪 I like turning ideas into working projects
+- 📚 Always learning something new, one project at a time
+- 💬 Ask me about Spring Boot, Flask, or building AI projects
+
+</details>
+
 </td>
 <td width="40%" align="center" valign="middle">
 
@@ -65,7 +77,7 @@ const gajapathi = {
 </tr>
 </table>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🛠️ Tech Arsenal
 
@@ -98,7 +110,15 @@ const gajapathi = {
 | DSA | ![](https://geps.dev/progress/65) | 🌱 Growing |
 | Docker / DevOps | ![](https://geps.dev/progress/45) | 🌱 Growing |
 
----
+### 🌱 Currently Learning
+
+<img src="https://skillicons.dev/icons?i=java,spring,docker,git&theme=dark" />
+
+![DSA](https://img.shields.io/badge/DSA-In%20Progress-39d353?style=for-the-badge)
+![System Design](https://img.shields.io/badge/System%20Design-Learning-8a2be2?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-Exploring-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 📊 GitHub Power Stats
 
@@ -107,11 +127,11 @@ const gajapathi = {
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=gajapathi-18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats"/>
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gajapathi-18&layout=compact&theme=tokyonight&hide_border=true" alt="langs"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gajapathi-18&theme=tokyonight&hide_border=true" alt="streak"/>
+<img src="https://streak-stats.demolab.com/?user=gajapathi-18&theme=tokyonight&hide_border=true" alt="streak"/>
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🏆 Achievement Trophies
 
@@ -121,7 +141,7 @@ const gajapathi = {
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🚀 Flagship Projects
 
@@ -190,7 +210,7 @@ Focus  : IT services ticket solution
 </tr>
 </table>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 💼 Work Experience
 
@@ -230,7 +250,7 @@ Org      : Ministry of MSME, Govt. of India
 </tr>
 </table>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🎓 Certifications & Achievements
 
@@ -259,11 +279,12 @@ Org      : Ministry of MSME, Govt. of India
 </tr>
 </table>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 📈 Contribution Activity Graph
 
 <div align="center">
+
 <img src="https://ghchart.rshah.org/00F5FF/gajapathi-18" width="100%" alt="contribution chart"/>
 
 </div>
@@ -276,7 +297,20 @@ Org      : Ministry of MSME, Govt. of India
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🤝 Open To
+
+<div align="center">
+
+![Internships](https://img.shields.io/badge/Internships-Open-39d353?style=for-the-badge)
+![SDE Roles](https://img.shields.io/badge/SDE%20Roles-Open-00bcd4?style=for-the-badge)
+![Collaboration](https://img.shields.io/badge/Collaboration-Open-8a2be2?style=for-the-badge)
+![Hackathons](https://img.shields.io/badge/Hackathons-Open-ff9800?style=for-the-badge)
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 💬 Dev Quote
 
@@ -286,9 +320,7 @@ Org      : Ministry of MSME, Govt. of India
 <tr>
 <td align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&italic=true&size=18&duration=4000&pause=2000&color=00F5FF&center=true&vCenter=true&width=620&height=60&lines=%22Make+it+work%2C+make+it+right%2C+make+it+fast.%22" alt="quote"/>
-
-<img src="https://img.shields.io/badge/%E2%80%94%20Kent%20Beck-ff0080?style=flat-square" alt="author"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&italic=true&size=18&duration=4000&pause=2000&color=00F5FF&center=true&vCenter=true&width=700&height=60&lines=%22Make+it+work%2C+make+it+right%2C+make+it+fast.%22+-+Kent+Beck;%22First%2C+solve+the+problem.+Then%2C+write+the+code.%22+-+John+Johnson;%22Talk+is+cheap.+Show+me+the+code.%22+-+Linus+Torvalds" alt="quotes"/>
 
 </td>
 </tr>
@@ -296,7 +328,7 @@ Org      : Ministry of MSME, Govt. of India
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🌐 Connect With Me
 
@@ -307,7 +339,6 @@ Org      : Ministry of MSME, Govt. of India
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gajapathi-18)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,100:00F5FF&height=140&section=footer&text=Let's%20Build%20Something%20Epic%20Together!&fontSize=24&fontColor=ffffff&fontAlignY=62" width="100%" alt="footer"/>
-
 
 
 </div>
