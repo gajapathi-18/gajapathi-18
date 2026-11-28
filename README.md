@@ -282,8 +282,17 @@ Org      : Ministry of MSME, Govt. of India
 
 <div align="center">
 
-> *"Talk is cheap. Show me the code."*
-> — Linus Torvalds
+<table>
+<tr>
+<td align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&italic=true&size=18&duration=4000&pause=2000&color=00F5FF&center=true&vCenter=true&width=620&height=60&lines=%22Make+it+work%2C+make+it+right%2C+make+it+fast.%22" alt="quote"/>
+
+<img src="https://img.shields.io/badge/%E2%80%94%20Kent%20Beck-ff0080?style=flat-square" alt="author"/>
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -299,6 +308,6 @@ Org      : Ministry of MSME, Govt. of India
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,100:00F5FF&height=140&section=footer&text=Let's%20Build%20Something%20Epic%20Together!&fontSize=24&fontColor=ffffff&fontAlignY=62" width="100%" alt="footer"/>
 
-`// Always open to collab`
+
 
 </div>
