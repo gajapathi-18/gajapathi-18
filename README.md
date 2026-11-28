@@ -264,8 +264,7 @@ Org      : Ministry of MSME, Govt. of India
 ## 📈 Contribution Activity Graph
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gajapathi-18&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph"/>
+<img src="https://ghchart.rshah.org/00F5FF/gajapathi-18" width="100%" alt="contribution chart"/>
 
 </div>
 
